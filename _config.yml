@@ -3,3 +3,6 @@ description: AI Resources
 theme: just-the-docs
 
 url: https://dylanbeadle.github.io
+
+# Jekyll leaves out folders that start with a dot; Apple needs this one.
+include: [".well-known"]

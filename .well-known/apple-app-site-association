@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["6S33D5WUE6.name.beadle.dylan.SpatialGM"],
+        "components": [{ "/": "/table/*", "?": { "t": "?*" } }]
+      }
+    ]
+  },
+  "appclips": {
+    "apps": ["6S33D5WUE6.name.beadle.dylan.SpatialGM.Clip"]
+  }
+}

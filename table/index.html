@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>You’re invited to a table in Spatial GM</title>
+<meta name="description" content="A table for role-playing games on Apple Vision Pro, Mac, iPad and iPhone.">
+<meta property="og:title" content="You’re invited to a table">
+<meta property="og:site_name" content="Spatial GM">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<!-- Once the app and its clip are on the App Store, with the app's number:
+<meta name="apple-itunes-app" content="app-id=APP_ID, app-clip-bundle-id=name.beadle.dylan.SpatialGM.Clip, app-clip-display=card">
+-->
+<style>
+  :root { color-scheme: light dark; --ground: #f5f2ec; --ink: #1d1b18; --quiet: #6a645b; --felt: #2f5d4a; --edge: #7a5533; }
+  @media (prefers-color-scheme: dark) { :root { --ground: #17150f; --ink: #f3eee4; --quiet: #a79f91; --felt: #2a5241; --edge: #5f4128; } }
+  body { margin: 0; min-height: 100svh; display: grid; place-items: center; background: var(--ground); color: var(--ink);
+         font: 1.0625rem/1.5 -apple-system, system-ui, sans-serif; }
+  main { max-width: 26rem; padding: 2rem 1.5rem; text-align: center; }
+  svg { width: min(100%, 20rem); height: auto; }
+  h1 { font: 600 1.75rem/1.2 ui-serif, Georgia, serif; margin: 1.5rem 0 .75rem; text-wrap: balance; }
+  p { margin: 0 0 .75rem; } .quiet { color: var(--quiet); font-size: .9375rem; }
+</style>
+</head>
+<body>
+<main>
+  <svg viewBox="0 0 320 180" role="img" aria-label="A round table with four seats">
+    <ellipse cx="160" cy="98" rx="112" ry="52" fill="var(--edge)"/>
+    <ellipse cx="160" cy="92" rx="104" ry="46" fill="var(--felt)"/>
+    <g fill="none" stroke="#fff" stroke-opacity=".22"><path d="M116 78h88M106 92h108M116 106h88M138 66v52M160 62v60M182 66v52"/></g>
+    <g fill="var(--quiet)"><circle cx="40" cy="70" r="13"/><circle cx="100" cy="24" r="12"/><circle cx="220" cy="24" r="12"/><circle cx="280" cy="70" r="13"/></g>
+    <path d="M160 74l15 9v18l-15 9-15-9V83z" fill="#e3b341"/><path d="M160 74l9 21h-18zM145 83l6 12-6 6zM175 83l-6 12 6 6z" fill="#fff" fill-opacity=".28"/>
+  </svg>
+  <h1>You’re invited to a table in Spatial GM</h1>
+  <p>Have the app? Open this link again on that device, and the table opens.</p>
+  <p class="quiet">Spatial GM runs on Apple Vision Pro, Mac, iPad and iPhone. It isn’t on the App Store yet: ask your GM how to get it.</p>
+</main>
+</body>
+</html>
